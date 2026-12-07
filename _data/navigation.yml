@@ -3,3 +3,5 @@ main:
     url: /Research/
   - title: "Blog"
     url: /blog/
+  - title: "Forecasts"
+    url: /forecasts/
